@@ -8,7 +8,7 @@ Windows PowerShell 7 환경에서 JDK 17, Android SDK Platform 35, Android SDK B
 .\tools\Build-Unsigned.ps1 -ToolsRoot $env:ANDROID_SDK_ROOT
 ```
 
-새 작업 폴더의 `StandardSettings-unsigned.apk`가 출력됩니다. 직접 빌드한 APK를 설치하려면 본인의 테스트 키로 서명해야 합니다. 설치된 공식 배포본을 다른 키로 서명한 파일로 덮어쓸 수 없습니다. 기존 앱과 데이터를 유지하려면 [릴리스](../../../releases)의 서명된 파일을 사용하세요.
+새 작업 폴더의 `StandardSettings-unsigned.apk`가 출력됩니다. 직접 빌드한 APK를 설치하려면 본인의 테스트 키로 서명해야 합니다. 설치된 공식 배포본을 다른 키로 서명한 파일로 덮어쓸 수 없습니다. 기존 앱과 데이터를 유지하려면 [릴리스](https://github.com/RealStoryJun/standard-settings/releases)의 서명된 파일을 사용하세요.
 
 ## 다운로드 파일 확인
 

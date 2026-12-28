@@ -2,7 +2,7 @@
 
 전자잉크 리더기의 기본 홈 화면에서 찾기 어려운 Android 설정을 큰 흑백 버튼으로 엽니다. 독립 실행 앱으로 키보드를 함께 설치할 필요가 없습니다.
 
-**[최신 APK 다운로드](../../releases/latest/download/StandardSettings.apk)** · [버전별 파일과 SHA-256](../../releases) · [소스 코드](source/src/)
+**[최신 APK 다운로드](https://github.com/RealStoryJun/standard-settings/releases/latest/download/StandardSettings.apk)** · [버전별 파일과 SHA-256](https://github.com/RealStoryJun/standard-settings/releases) · [소스 코드](source/src/) · [소스 ZIP](https://github.com/RealStoryJun/standard-settings/archive/refs/tags/v1.6.zip)
 
 Android 9 이상이며 외부 APK 설치가 가능한 기기에서 사용합니다. 별도의 루트 권한이나 USB 디버깅이 필요하지 않습니다.
 
