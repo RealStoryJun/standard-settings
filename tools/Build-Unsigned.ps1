@@ -20,7 +20,7 @@ if(!(Test-Path -LiteralPath "$bt/aapt.exe")){
 }
 $jar=Join-Path $ToolsRoot android-35/android.jar
 if(!(Test-Path -LiteralPath $jar)){$jar=Join-Path $ToolsRoot platforms/android-35/android.jar}
-if(!$WorkDir){$WorkDir=Join-Path ([IO.Path]::GetTempPath()) ('StandardSettings-'+[guid]::NewGuid().ToString('N'))}
+if(!$WorkDir){$WorkDir=Join-Path ([IO.Path]::GetTempPath()) ('MasterLink-'+[guid]::NewGuid().ToString('N'))}
 if(Test-Path -LiteralPath $WorkDir){throw 'Choose a new work directory.'}
 [xml]$manifest=Get-Content -LiteralPath "$SourceDir/AndroidManifest.xml" -Raw
 if($manifest.manifest.package -ne 'local.ink.settings'){throw 'Wrong source project.'}
@@ -50,7 +50,7 @@ try{
         & "$bt/aapt.exe" add raw.apk @dex
         Assert-BuildStep
     }finally{Pop-Location}
-    & "$bt/zipalign.exe" -f 4 build/raw.apk StandardSettings-unsigned.apk
+    & "$bt/zipalign.exe" -f 4 build/raw.apk MasterLink-unsigned.apk
     Assert-BuildStep
-    "Unsigned APK: $out/StandardSettings-unsigned.apk"
+    "Unsigned APK: $out/MasterLink-unsigned.apk"
 }finally{Pop-Location}

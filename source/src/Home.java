@@ -177,7 +177,7 @@ public class Home extends Activity {
   page.addView(content,new ScrollView.LayoutParams(FILL,WRAP));
   LinearLayout header=new LinearLayout(this);header.setGravity(Gravity.CENTER_VERTICAL);
   header.setPadding(dp(gutter),0,dp(gutter),0);
-  TextView head=text("표준 설정",31,true);
+  TextView head=text(getTitle().toString(),31,true);
   LinearLayout button=makeTile("Android 전체 설정","SETTINGS");
   if(!wide){
    header.setOrientation(LinearLayout.VERTICAL);
